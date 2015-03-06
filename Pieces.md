@@ -18,9 +18,16 @@ king.js
 * constructor: name and color.
 * check whether king has already been castled (isMoved), and whether it is checked (isChecked).
 
+knight.js
+* constructor: name and color.
+
+pawn.js
+* constructor: name and color.
+* check if first move.
+
+queen.js
+* constructor: name and color.
+
 rook.js
 * constructor: name and color.
 * check whether rook has already been castled (isMoved).
-
-knight.js
-* constructor: name and color.
